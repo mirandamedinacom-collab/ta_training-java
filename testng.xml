@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="TestSuite" parallel="methods" thread-count="3">
+
+    <test name="Test Exercise">
+        <classes>
+            <class name="com.miranda.TestExercise"/>
+        </classes>
+    </test>
+
+</suite>
